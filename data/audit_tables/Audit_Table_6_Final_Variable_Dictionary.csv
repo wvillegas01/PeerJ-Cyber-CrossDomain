@@ -1,0 +1,17 @@
+﻿variable,type,role,definition,formula
+duration,numeric,base,Flow or connection duration harmonized from dataset-specific duration fields.,
+protocol,categorical,base,Network protocol identifier harmonized from protocol fields.,
+src_bytes,numeric,base,Bytes sent from the source side of the flow.,
+dst_bytes,numeric,base,Bytes sent from the destination side of the flow.,
+src_pkts,numeric,base,Packets sent from the source side of the flow.,
+dst_pkts,numeric,base,Packets sent from the destination side of the flow.,
+label,binary,target,"Normalized binary class label, where 0 indicates normal or benign traffic and 1 indicates attack or anomalous traffic.",
+label_raw,categorical,metadata,Original dataset-specific label retained for traceability.,
+total_bytes,numeric,derived,Total bytes exchanged in the flow.,src_bytes + dst_bytes
+total_pkts,numeric,derived,Total packets exchanged in the flow.,src_pkts + dst_pkts
+byte_ratio,numeric,derived,Asymmetry between source and destination byte volumes.,src_bytes / (dst_bytes + 1)
+pkt_ratio,numeric,derived,Asymmetry between source and destination packet counts.,src_pkts / (dst_pkts + 1)
+bytes_per_pkt,numeric,derived,Average byte volume per observed packet after harmonization.,total_bytes / (total_pkts + 1)
+pkt_rate,numeric,derived,Packet intensity adjusted by flow duration.,total_pkts / (duration + 1)
+byte_rate,numeric,derived,Byte intensity adjusted by flow duration.,total_bytes / (duration + 1)
+dataset_source,categorical,metadata,Identifier of the source benchmark after harmonization.,

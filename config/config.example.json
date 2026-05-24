@@ -1,0 +1,23 @@
+{
+  "base_path": "path/to/original/public/ids/datasets",
+  "output_root": "outputs/generated",
+  "random_state": 42,
+  "datasets": {
+    "UNSW_train": {
+      "keyword": "UNSW_NB15_training-set",
+      "domain": "Enterprise"
+    },
+    "UNSW_test": {
+      "keyword": "UNSW_NB15_testing-set",
+      "domain": "Enterprise"
+    },
+    "TON_network": {
+      "keyword": "train_test_network",
+      "domain": "IoT"
+    },
+    "CICIDS_0214": {
+      "keyword": "02-14-2018",
+      "domain": "Mixed"
+    }
+  }
+}

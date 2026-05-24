@@ -1,0 +1,8 @@
+﻿mapped_column,CICIDS_0214,TON_network,UNSW_test,UNSW_train,available_in_n_datasets,common_to_all
+dst_bytes,True,True,True,True,4,True
+dst_pkts,True,True,True,True,4,True
+duration,True,True,True,True,4,True
+label,True,True,True,True,4,True
+protocol,True,True,True,True,4,True
+src_bytes,True,True,True,True,4,True
+src_pkts,True,True,True,True,4,True

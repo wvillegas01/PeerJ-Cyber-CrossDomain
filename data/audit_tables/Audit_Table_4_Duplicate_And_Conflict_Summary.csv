@@ -1,0 +1,5 @@
+﻿dataset,rows_before,rows_after,duplicates_removed,duplicates_removed_pct,feature_columns_used,conflicting_feature_patterns,rows_removed_due_to_conflicts,rows_removed_pct
+UNSW_train,175341,82508,92833,52.9443,"duration, protocol, src_bytes, dst_bytes, src_pkts, dst_pkts, total_bytes, total_pkts, byte_ratio, pkt_ratio, bytes_per_pkt, pkt_rate, byte_rate",0,0,0.0
+UNSW_test,82332,43516,38816,47.1457,"duration, protocol, src_bytes, dst_bytes, src_pkts, dst_pkts, total_bytes, total_pkts, byte_ratio, pkt_ratio, bytes_per_pkt, pkt_rate, byte_rate",0,0,0.0
+TON_network,211043,89371,121672,57.6527,"duration, protocol, src_bytes, dst_bytes, src_pkts, dst_pkts, total_bytes, total_pkts, byte_ratio, pkt_ratio, bytes_per_pkt, pkt_rate, byte_rate",0,0,0.0
+CICIDS_0214,1048575,550212,498363,47.5276,"duration, protocol, src_bytes, dst_bytes, src_pkts, dst_pkts, total_bytes, total_pkts, byte_ratio, pkt_ratio, bytes_per_pkt, pkt_rate, byte_rate",0,0,0.0

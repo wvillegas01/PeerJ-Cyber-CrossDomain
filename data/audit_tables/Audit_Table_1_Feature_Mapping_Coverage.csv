@@ -1,0 +1,5 @@
+﻿dataset,original_columns,mapped_columns,unmapped_columns,mapping_coverage_pct,domain
+CICIDS_0214,80,7,73,8.75,Mixed
+TON_network,44,7,37,15.91,IoT
+UNSW_test,45,7,38,15.56,Enterprise
+UNSW_train,45,7,38,15.56,Enterprise

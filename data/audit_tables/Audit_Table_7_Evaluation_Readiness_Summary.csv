@@ -1,0 +1,5 @@
+﻿dataset,domain,file,rows,columns,normal_count,attack_count,normal_pct,attack_pct,original_columns,mapped_columns,mapping_coverage_pct,duplicates_removed_pct,conflicting_feature_patterns,rows_removed_due_to_conflicts,has_final_binary_label,has_nulls_after_final_cleaning,has_remaining_conflict_rows,audit_status
+UNSW_train,Enterprise,data/final/UNSW_train_final_clean_rawscale.csv,82508,16,41345,41163,50.1103,49.8897,45,7,15.56,52.9443,0,0,True,False,False,analysis_ready_with_documented_constraints
+UNSW_test,Enterprise,data/final/UNSW_test_final_clean_rawscale.csv,43516,16,28024,15492,64.3993,35.6007,45,7,15.56,47.1457,0,0,True,False,False,analysis_ready_with_documented_constraints
+TON_network,IoT,data/final/TON_network_final_clean_rawscale.csv,89371,16,22884,66487,25.6056,74.3944,44,7,15.91,57.6527,0,0,True,False,False,analysis_ready_with_documented_constraints
+CICIDS_0214,Mixed,data/final/CICIDS_0214_final_clean_rawscale.csv,550212,16,459368,90844,83.4893,16.5107,80,7,8.75,47.5276,0,0,True,False,False,analysis_ready_with_documented_constraints

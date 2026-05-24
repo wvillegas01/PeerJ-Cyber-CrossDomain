@@ -1,0 +1,6 @@
+﻿dataset,domain,file,rows,columns,normal_count,attack_count,normal_pct,attack_pct
+UNSW_train,Enterprise,data/final/UNSW_train_final_clean_rawscale.csv,82508,16,41345,41163,50.1103,49.8897
+UNSW_test,Enterprise,data/final/UNSW_test_final_clean_rawscale.csv,43516,16,28024,15492,64.3993,35.6007
+TON_network,IoT,data/final/TON_network_final_clean_rawscale.csv,89371,16,22884,66487,25.6056,74.3944
+CICIDS_0214,Mixed,data/final/CICIDS_0214_final_clean_rawscale.csv,550212,16,459368,90844,83.4893,16.5107
+all_datasets,Combined,data/final/all_datasets_final_clean_rawscale.csv,765607,16,551621,213986,72.0502,27.9498

@@ -1,0 +1,7 @@
+﻿Dataset pair,Left source,Right source,Mean JS divergence,Median JS divergence,Maximum JS divergence,Top divergent feature,Second divergent feature,Third divergent feature
+UNSW train vs UNSW test,UNSW train,UNSW test,0.01075119294443361,0.01100844657984274,0.01844960209996333,dst_bytes,bytes_per_pkt,dst_pkts
+UNSW train vs TON IoT,UNSW train,TON IoT,0.4273818830704539,0.4076476976671877,0.6764632500737195,src_bytes,src_pkts,dst_pkts
+UNSW train vs CICIDS 02-14,UNSW train,CICIDS 02-14,0.5813765264938419,0.4943066871538045,0.9939892554471577,pkt_rate,duration,byte_rate
+UNSW test vs TON IoT,UNSW test,TON IoT,0.416188212715445,0.4097488867707334,0.672885655962282,src_bytes,src_pkts,dst_pkts
+UNSW test vs CICIDS 02-14,UNSW test,CICIDS 02-14,0.5785251666032728,0.4921840879605275,0.995707070976604,pkt_rate,duration,byte_rate
+TON IoT vs CICIDS 02-14,TON IoT,CICIDS 02-14,0.4342318397643641,0.3157584648549831,0.9606324729468272,pkt_rate,duration,byte_rate
